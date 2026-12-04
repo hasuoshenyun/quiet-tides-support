@@ -1,0 +1,11 @@
+:root{color-scheme:light;--ink:#193f46;--sea:#165e69}
+*{box-sizing:border-box}
+body{margin:0;background:#f7faf8;color:#253f42;font:17px/1.65 "Atkinson Hyperlegible Next",system-ui,sans-serif}
+header,main,footer{max-width:48rem;margin:auto;padding:1.6rem clamp(1.2rem,4vw,3rem)}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #cadbd7}
+header a:first-child{font-family:Georgia,serif;font-size:1.35rem;text-decoration:none;color:var(--ink)}
+h1,h2{color:var(--ink);font-family:Georgia,serif;font-weight:500;line-height:1.15}
+h1{font-size:clamp(2.4rem,7vw,3.8rem);margin:.6em 0 .45em}
+h2{font-size:1.55rem;margin:1.6em 0 .4em}
+p{margin:.5em 0 1em}a{color:var(--sea);text-underline-offset:.2em}
+footer{border-top:1px solid #cadbd7;font-size:.95rem}
